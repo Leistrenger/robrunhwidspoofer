@@ -1,3 +1,5 @@
+<img width="860" height="530" alt="2026-12-08_19-18" src="https://github.com/user-attachments/assets/bae81c3c-92df-4a5e-80fe-65ca5003c49d" />
+
 # RobRun HWID Spoofer | Kernel-Level Identity Masking
 
 ## Overview
